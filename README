@@ -1,0 +1,199 @@
+Here’s a **clean, ATS-heavy, GitHub-ready README.md** for your project. You can directly copy-paste it 👇
+
+---
+
+# 🚗 WhatsNext Vision Motors – Salesforce Automation System
+
+## 📌 Overview
+
+This project is a **Salesforce-based automation system** designed for **WhatsNext Vision Motors** to enhance customer experience and streamline vehicle ordering operations.
+
+The system focuses on:
+
+* Intelligent **dealer assignment**
+* Real-time **stock validation**
+* Automated **order status updates**
+* Efficient **CRM management**
+
+By automating key workflows, the solution reduces manual effort, prevents errors, and improves overall operational efficiency.
+
+---
+
+## 🎯 Key Features
+
+### 🔹 Smart Dealer Assignment
+
+* Automatically assigns the **nearest dealer** based on customer location
+* Improves delivery speed and customer convenience
+
+### 🔹 Stock Validation System
+
+* Prevents order placement if vehicle is **out of stock**
+* Ensures only valid and fulfillable orders are created
+
+### 🔹 Automated Order Status Updates
+
+* Orders marked as:
+
+  * `Pending` → if stock unavailable
+  * `Confirmed` → if stock available
+* Ensures **real-time order tracking and transparency**
+
+### 🔹 CRM Management
+
+* Centralized management of:
+
+  * Vehicle details
+  * Dealer information
+  * Customer orders
+* Supports tracking of **test drives and service requests**
+
+### 🔹 Email Automation
+
+* Automated reminders for:
+
+  * Test drives
+  * Order updates
+  * Stock notifications
+
+---
+
+## ⚙️ Tech Stack
+
+| Technology            | Purpose                       |
+| --------------------- | ----------------------------- |
+| Salesforce CRM        | Core platform                 |
+| Apex                  | Business logic implementation |
+| Apex Triggers         | Real-time automation          |
+| Batch Apex            | Bulk data processing          |
+| Scheduled Apex        | Periodic updates              |
+| Lightning App Builder | UI customization              |
+| Salesforce Flows      | Workflow automation           |
+
+---
+
+## 🏗️ System Architecture
+
+```
+Customer → Order Creation → Stock Validation (Trigger)
+        → Dealer Assignment (Location Logic)
+        → Order Status Update
+        → Batch Job (Stock Check)
+        → Email Notifications
+```
+
+---
+
+## 🔄 Workflow
+
+1. Customer places an order
+2. System checks **vehicle availability**
+3. If out of stock → order blocked
+4. If available →
+
+   * Assign nearest dealer
+   * Set status to *Confirmed*
+5. Batch job periodically updates stock & order status
+6. Email notifications are triggered
+
+---
+
+## 📂 Project Structure
+
+```
+/force-app
+ ├── main/default/
+ │    ├── classes/        # Apex Classes
+ │    ├── triggers/       # Apex Triggers
+ │    ├── objects/        # Custom Objects
+ │    ├── flows/          # Salesforce Flows
+ │    ├── layouts/        # UI Layouts
+ │    └── batch/          # Batch Apex Jobs
+```
+
+---
+
+## 🧠 Concepts Implemented
+
+* Data Modeling (Objects & Relationships)
+* Record-Triggered Flows
+* Apex & Trigger Framework
+* Batch Processing
+* Scheduled Jobs
+* CRM Automation
+
+---
+
+## 🚀 Setup Instructions
+
+### 1️⃣ Prerequisites
+
+* Salesforce Developer Account
+* VS Code with Salesforce Extensions
+* Salesforce CLI installed
+
+### 2️⃣ Clone Repository
+
+```bash
+git clone https://github.com/your-username/whatsnext-salesforce.git
+cd whatsnext-salesforce
+```
+
+### 3️⃣ Authorize Org
+
+```bash
+sfdx auth:web:login -a DevOrg
+```
+
+### 4️⃣ Deploy Code
+
+```bash
+sfdx force:source:deploy -p force-app
+```
+
+### 5️⃣ Assign Permission Set
+
+```bash
+sfdx force:user:permset:assign -n YourPermissionSet
+```
+
+---
+
+## 📊 Business Impact
+
+* ⏱️ Reduced order processing time
+* ❌ Eliminated invalid orders
+* 📈 Improved customer satisfaction
+* 🔄 Automated operational workflows
+* 👨‍💼 Reduced manual workload
+
+---
+
+## 📈 Future Enhancements
+
+* AI-based dealer recommendation
+* Predictive stock management
+* Integration with external inventory systems
+* Mobile app support
+
+---
+
+## 🤝 Contribution
+
+Contributions are welcome!
+Feel free to fork the repo and submit pull requests.
+
+---
+
+## 📜 License
+
+This project is for educational and demonstration purposes.
+
+---
+
+If you want 🔥
+I can also:
+
+* Add **ER diagram + architecture diagram**
+* Make this README **ATS optimized for resume projects**
+* Add **demo screenshots section** for GitHub attractiveness
